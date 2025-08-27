@@ -1,0 +1,544 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PKF Imprints - Modern Printing Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter for a clean, modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome CDN for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc; /* Lighter background */
+            color: #2d3748; /* Dark gray text */
+        }
+        h1, h2 {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* Custom color palette */
+        .bg-accent-blue { background-color: #3b82f6; }
+        .text-accent-blue { color: #3b82f6; }
+        .bg-accent-indigo { background-color: #4c51bf; }
+        .text-accent-indigo { color: #4c51bf; }
+        .bg-accent-pink { background-color: #ec4899; }
+        .text-accent-pink { color: #ec4899; }
+        .bg-accent-green { background-color: #10b981; }
+        .text-accent-green { color: #10b981; }
+        .bg-gray-100 { background-color: #f3f4f6; }
+        .bg-dark { background-color: #1a202c; }
+        .text-dark { color: #1a202c; }
+
+        /* Modern button styling with subtle hover effects */
+        .btn-modern {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .btn-modern:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Hero Section Gradient Background */
+        .hero-gradient {
+            background: linear-gradient(135deg, #4c51bf, #3b82f6);
+        }
+
+        /* Keyframe animations for hero elements */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .animate-fadeInDown { animation: fadeInDown 0.8s ease-out; }
+        .animate-fadeInUp { animation: fadeInUp 0.8s ease-out; }
+
+        /* Carousel specific styles */
+        .carousel-container {
+            overflow: hidden;
+            position: relative;
+        }
+
+        .carousel-slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .carousel-slide {
+            flex-shrink: 0;
+            width: 100%;
+            padding: 0 1rem;
+        }
+
+        .carousel-nav-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 3rem;
+            height: 3rem;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .carousel-nav-btn:hover {
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .dot {
+            width: 0.75rem;
+            height: 0.75rem;
+            background-color: #cbd5e0; /* gray-300 */
+            border-radius: 50%;
+            margin: 0 0.5rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .dot.active {
+            background-color: #4c51bf; /* accent-indigo */
+        }
+        
+        /* New section styles for visual appeal */
+        .service-card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Animation for elements appearing on scroll */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .animate-on-scroll.in-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="leading-normal tracking-normal">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-md">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center px-4 py-4">
+            <!-- Logo and Business Name -->
+            <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                <!-- Placeholder for Logo -->
+                <img src="https://imgur.com/oUhAdok.png" alt="PKF Imprints Logo" class="rounded-full shadow-lg h-28 w-28 object-cover">
+                <h1 class="text-4xl font-bold text-dark">PKF Imprints</h1>
+            </div>
+            <nav>
+                <ul class="flex space-x-6 text-sm md:text-lg font-semibold text-gray-700">
+                    <li><a href="#home" class="hover:text-accent-indigo transition duration-300">Home</a></li>
+                    <li><a href="#services" class="hover:text-accent-indigo transition duration-300">Services</a></li>
+                    <li><a href="#products" class="hover:text-accent-indigo transition duration-300">Products</a></li>
+                    <li><a href="#about" class="hover:text-accent-indigo transition duration-300">About Us</a></li>
+                    <li><a href="#order-form" class="hover:text-accent-indigo transition duration-300">Order Now</a></li>
+                    <li><a href="#contact" class="hover:text-accent-indigo transition duration-300">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Gradient Background -->
+    <section id="home" class="hero-gradient text-center py-24 md:py-36 min-h-screen flex items-center justify-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-5xl md:text-6xl font-extrabold mb-4 text-white animate-fadeInDown">
+                Your Vision, Printed Perfectly.
+            </h2>
+            <p class="text-xl md:text-2xl font-bold mb-8 text-gray-200 animate-fadeInUp">
+                Where quality meets expectations.
+            </p>
+            <p class="text-lg md:text-xl mb-8 text-gray-200 animate-fadeInUp max-w-2xl mx-auto">
+                Discover exceptional quality printing services for all your personal and business needs.
+            </p>
+            <a href="#services" class="inline-block bg-white text-accent-blue font-semibold py-3 px-8 rounded-lg shadow-lg btn-modern">
+                Explore Our Services
+            </a>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100 relative z-10">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center text-dark mb-12 animate-on-scroll">What We Offer</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Card 1: Custom Apparel Printing -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 service-card-hover text-center animate-on-scroll">
+                    <i class="fas fa-tshirt text-4xl mb-4 text-accent-indigo"></i>
+                    <h3 class="text-xl font-bold mb-2">Custom Apparel Printing</h3>
+                    <p class="text-gray-600">Personalized T-shirts, hoodies, and more to express your unique style.</p>
+                </div>
+                <!-- Service Card 2: Promotional Items -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 service-card-hover text-center animate-on-scroll">
+                    <i class="fas fa-mug-hot text-4xl mb-4 text-accent-pink"></i>
+                    <h3 class="text-xl font-bold mb-2">Promotional Items</h3>
+                    <p class="text-gray-600">Brand your giveaways with custom cups, mugs, and key rings.</p>
+                </div>
+                <!-- Service Card 3: Graphic Design -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 service-card-hover text-center animate-on-scroll">
+                    <i class="fas fa-palette text-4xl mb-4 text-accent-green"></i>
+                    <h3 class="text-xl font-bold mb-2">Graphic Design</h3>
+                    <p class="text-gray-600">Professional design services to create stunning logos and branding materials.</p>
+                </div>
+                <!-- Service Card 4: Event Programs & Invitations -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 service-card-hover text-center animate-on-scroll">
+                    <i class="fas fa-clipboard-list text-4xl mb-4 text-accent-blue"></i>
+                    <h3 class="text-xl font-bold mb-2">Event Programs & Invitations</h3>
+                    <p class="text-gray-600">Elegant programs and invitations for weddings, parties, and corporate events.</p>
+                </div>
+                <!-- Service Card 5: Brochures & Flyers -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 service-card-hover text-center animate-on-scroll">
+                    <i class="fas fa-file-alt text-4xl mb-4 text-accent-pink"></i>
+                    <h3 class="text-xl font-bold mb-2">Brochures & Flyers</h3>
+                    <p class="text-gray-600">High-quality, professional print materials to promote your business effectively.</p>
+                </div>
+                <!-- Service Card 6: Business Card Printing -->
+                <div class="bg-white p-8 rounded-xl shadow-md transition duration-300 service-card-hover text-center animate-on-scroll">
+                    <i class="fas fa-id-card text-4xl mb-4 text-accent-indigo"></i>
+                    <h3 class="text-xl font-bold mb-2">Business Card Printing</h3>
+                    <p class="text-gray-600">Leave a memorable impression with custom-designed business cards.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Gallery Section (Carousel) -->
+    <section id="products" class="py-20 bg-accent-blue relative z-10">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-white mb-12 animate-on-scroll">Our Latest Prints</h2>
+            <div class="relative max-w-3xl mx-auto">
+                <!-- Carousel Container -->
+                <div id="productCarousel" class="carousel-container rounded-xl shadow-md">
+                    <div id="carouselSlides" class="carousel-slides">
+                        <!-- Product Slide 1: Wedding Program Image -->
+                        <div class="carousel-slide">
+                            <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                                <img src="https://imgur.com/GdsX7se.png" alt="Wedding Program" class="w-full h-80 object-contain rounded-lg mb-4">
+                                <p class="text-lg font-semibold text-gray-700">Wedding Program</p>
+                            </div>
+                        </div>
+                        <!-- Product Slide 2: Customized T-Shirt -->
+                        <div class="carousel-slide">
+                            <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                                <img src="https://imgur.com/7HA7r7O.png" alt="Customized T-Shirt" class="w-full h-80 object-contain rounded-lg mb-4">
+                                <p class="text-lg font-semibold text-gray-700">Customized T-Shirt</p>
+                            </div>
+                        </div>
+                        <!-- Product Slide 3: Customized Phone Case -->
+                        <div class="carousel-slide">
+                            <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                                <img src="https://imgur.com/ZJJQOcN.png" alt="Customized Phone Case" class="w-full h-80 object-contain rounded-lg mb-4">
+                                <p class="text-lg font-semibold text-gray-700">Customized Phone Case</p>
+                            </div>
+                        </div>
+                        <!-- Product Slide 4: Graphic Design Services -->
+                        <div class="carousel-slide">
+                            <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                                <img src="https://imgur.com/6k08EwF.png" alt="Graphic Design Services" class="w-full h-80 object-contain rounded-lg mb-4">
+                                <p class="text-lg font-semibold text-gray-700">Graphic Design Services</p>
+                            </div>
+                        </div>
+                        <!-- Product Slide 5: Customized Pouch -->
+                        <div class="carousel-slide">
+                            <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                                <img src="https://imgur.com/skW5xHk.png" alt="Customized Pouch" class="w-full h-80 object-contain rounded-lg mb-4">
+                                <p class="text-lg font-semibold text-gray-700">Customized Pouch</p>
+                            </div>
+                        </div>
+                        <!-- Product Slide 6: Product Labels -->
+                        <div class="carousel-slide">
+                            <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                                <img src="https://imgur.com/x8ngoaK.png" alt="Product Labels" class="w-full h-80 object-contain rounded-lg mb-4">
+                                <p class="text-lg font-semibold text-gray-700">Product Labels</p>
+                            </div>
+                        </div>
+                        <!-- Product Slide 7: Keyrings -->
+                        <div class="carousel-slide">
+                            <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                                <img src="https://imgur.com/Z3SQ115.png" alt="Keyrings" class="w-full h-80 object-contain rounded-lg mb-4">
+                                <p class="text-lg font-semibold text-gray-700">Keyrings</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Navigation Buttons -->
+                <button id="prevBtn" class="carousel-nav-btn left-0 ml-4 rounded-full bg-accent-pink text-white hover:bg-dark transition duration-300">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button id="nextBtn" class="carousel-nav-btn right-0 mr-4 rounded-full bg-accent-pink text-white hover:bg-dark transition duration-300">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <!-- Dot Indicators -->
+                <div id="carouselDots" class="carousel-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white relative z-10">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-dark mb-8 animate-on-scroll">About PKF Imprints</h2>
+            <p class="text-lg leading-relaxed max-w-3xl mx-auto mb-8 text-gray-600 animate-on-scroll">
+                At PKF Imprints, located in the heart of Kingston, Jamaica, we are passionate about bringing your creative ideas to vibrant life.
+                With a commitment to quality and customer satisfaction, we offer a wide range of printing services, from personalized apparel
+                and promotional items to stunning graphic design and event materials. Our team is dedicated to providing
+                top-notch service and products that make a lasting impression. Let us help you leave your mark!
+            </p>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order-form" class="py-20 bg-accent-green relative z-10">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-8 text-white animate-on-scroll">Place Your Order</h2>
+            <p class="text-lg mb-8 max-w-2xl mx-auto text-gray-200 animate-on-scroll">Fill out the form below with your order details and we'll get back to you with a final quote and confirmation.</p>
+
+            <form action="https://formspree.io/f/mjkolqpb" method="POST" id="orderForm" class="bg-white p-8 rounded-xl shadow-lg max-w-lg mx-auto text-gray-800 animate-on-scroll">
+                <!-- User Information -->
+                <div class="mb-6 text-left">
+                    <label for="name" class="block text-sm font-semibold mb-2 text-dark">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="John Doe"
+                           class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-accent-blue" required>
+                </div>
+                <div class="mb-6 text-left">
+                    <label for="email" class="block text-sm font-semibold mb-2 text-dark">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="john.doe@example.com"
+                           class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-accent-blue" required>
+                </div>
+                <div class="mb-6 text-left">
+                    <label for="phone" class="block text-sm font-semibold mb-2 text-dark">Phone Number (Optional)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="(876) 123-4567"
+                           class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-accent-blue">
+                </div>
+
+                <!-- Order Details -->
+                <div class="mb-6 text-left">
+                    <label for="product_type" class="block text-sm font-semibold mb-2 text-dark">Product Type</label>
+                    <select id="product_type" name="product_type"
+                            class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-accent-blue" required>
+                        <option value="" disabled selected>Select a product...</option>
+                        <option value="Wedding Program">Wedding Program</option>
+                        <option value="Customized T-Shirt">Customized T-Shirt</option>
+                        <option value="Customized Phone Case">Customized Phone Case</option>
+                        <option value="Graphic Design Services">Graphic Design Services</option>
+                        <option value="Customized Pouch">Customized Pouch</option>
+                        <option value="Product Labels">Product Labels</option>
+                        <option value="Keyrings">Keyrings</option>
+                        <option value="Blank and Printed Mugs">Blank and Printed Mugs</option>
+                        <option value="Bulk Key Rings">Bulk Key Rings</option>
+                        <option value="Branded Mugs">Branded Mugs</option>
+                        <option value="Promotional Items (Cups, Mugs, Key Rings)">Promotional Items (Cups, Mugs, Key Rings)</option>
+                        <option value="Graphic Design Service">Graphic Design Service</option>
+                        <option value="Event Programs & Invitations">Event Programs & Invitations</option>
+                        <option value="Brochures & Flyers">Brochures & Flyers</option>
+                        <option value="Business Card Printing">Business Card Printing</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="mb-6 text-left">
+                    <label for="quantity" class="block text-sm font-semibold mb-2 text-dark">Quantity</label>
+                    <input type="number" id="quantity" name="quantity" placeholder="e.g., 50" min="1"
+                           class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-accent-blue" required>
+                </div>
+                <div class="mb-6 text-left">
+                    <label for="design_details" class="block text-sm font-semibold mb-2 text-dark">Design & Order Details</label>
+                    <textarea id="design_details" name="design_details" rows="5" placeholder="Please describe your design idea, including any text, colors, sizes, and a link to your reference image or logo (if available)."
+                              class="w-full px-4 py-2 rounded-lg border-2 border-gray-300 focus:outline-none focus:border-accent-blue" required></textarea>
+                </div>
+                <button type="submit" class="w-full bg-accent-blue text-white font-bold py-3 px-8 rounded-lg shadow-lg btn-modern">
+                    Place Order
+                </button>
+            </form>
+            <div id="orderSuccessMessage" class="hidden mt-6 bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded-xl relative">
+                <span class="block sm:inline">Your order has been sent successfully! We will contact you soon with a final quote and confirmation.</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-dark text-white relative z-10">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-8 animate-on-scroll">Contact Us</h2>
+            <p class="text-lg mb-4 text-gray-300 animate-on-scroll">Get in touch with us to discuss your project or get a quote.</p>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8 text-lg font-semibold animate-on-scroll">
+                <p>📧 <a href="mailto:pkfimprints2025@gmail.com" class="hover:text-accent-blue transition duration-300">pkfimprints2025@gmail.com</a></p>
+                <p>📞 <a href="tel:+18765653857" class="hover:text-accent-blue transition duration-300">(876) 565-3857</a></p>
+                <p>📍 Kingston, Jamaica</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 text-gray-400 py-6 text-center">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2025 PKF Imprints. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script to handle form submission without page reload -->
+    <script>
+        const form = document.getElementById('orderForm');
+        const successMessage = document.getElementById('orderSuccessMessage');
+
+        form.addEventListener('submit', async function(event) {
+            // Prevent the default form submission
+            event.preventDefault();
+
+            // Disable the form button to prevent multiple submissions
+            const submitButton = event.submitter;
+            submitButton.disabled = true;
+            submitButton.innerHTML = 'Sending...';
+
+            const formData = new FormData(form);
+
+            try {
+                const response = await fetch(form.action, {
+                    method: form.method,
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                if (response.ok) {
+                    // Show success message
+                    successMessage.classList.remove('hidden');
+                    // Reset the form
+                    form.reset();
+                } else {
+                    // Handle non-2xx responses (e.g., server errors)
+                    const data = await response.json();
+                    if (data.hasOwnProperty('errors')) {
+                        console.error(data["errors"].map(error => error["message"]).join(", "));
+                    } else {
+                        console.error("Oops! There was a problem submitting your form.");
+                    }
+                }
+            } catch (error) {
+                // Handle network errors
+                console.error('Error submitting form:', error);
+            } finally {
+                // Re-enable the button and restore its text
+                submitButton.disabled = false;
+                submitButton.innerHTML = 'Place Order';
+            }
+        });
+    </script>
+
+    <!-- Script for Carousel Functionality -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const carouselSlides = document.getElementById('carouselSlides');
+            const slides = document.querySelectorAll('.carousel-slide');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const dotsContainer = document.getElementById('carouselDots');
+            const dots = document.querySelectorAll('.dot');
+            
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            // Function to update the carousel position and dot indicators
+            function updateCarousel() {
+                const offset = -currentSlide * 100;
+                carouselSlides.style.transform = `translateX(${offset}%)`;
+
+                dots.forEach((dot, index) => {
+                    if (index === currentSlide) {
+                        dot.classList.add('active');
+                    } else {
+                        dot.classList.remove('active');
+                    }
+                });
+            }
+
+            // Event listener for the "next" button
+            nextBtn.addEventListener('click', () => {
+                currentSlide = (currentSlide + 1) % totalSlides;
+                updateCarousel();
+            });
+
+            // Event listener for the "previous" button
+            prevBtn.addEventListener('click', () => {
+                currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                updateCarousel();
+            });
+
+            // Event listeners for each dot
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    currentSlide = index;
+                    updateCarousel();
+                });
+            });
+
+            // Optional: Add swipe functionality for mobile devices
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            carouselSlides.addEventListener('touchstart', (e) => {
+                touchStartX = e.touches[0].clientX;
+            });
+
+            carouselSlides.addEventListener('touchend', (e) => {
+                touchEndX = e.changedTouches[0].clientX;
+                if (Math.abs(touchStartX - touchEndX) > 50) {
+                    if (touchEndX < touchStartX) {
+                        // Swipe left (next)
+                        nextBtn.click();
+                    } else {
+                        // Swipe right (previous)
+                        prevBtn.click();
+                    }
+                }
+            });
+        });
+    </script>
+
+    <!-- Script for Scroll-based Animations -->
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 });
+
+        document.querySelectorAll('.animate-on-scroll').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
